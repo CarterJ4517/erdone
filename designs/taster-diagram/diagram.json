@@ -102,7 +102,7 @@
           "length": 100,
           "precision": null,
           "isPrimary": false,
-          "isNotNull": true
+          "isNotNull": false
         },
         {
           "id": "f759999c-1b40-4fca-be63-26b32dae1025",
@@ -113,7 +113,7 @@
           "length": 100,
           "precision": null,
           "isPrimary": false,
-          "isNotNull": true
+          "isNotNull": false
         },
         {
           "id": "521f3a82-3bf7-40a0-baff-99182978718a",
@@ -123,6 +123,39 @@
           "type": "DECIMAL",
           "length": 5,
           "precision": 2,
+          "isPrimary": false,
+          "isNotNull": false
+        },
+        {
+          "id": "3e7161e7-2cd6-4f2c-9281-f73afd645f1b",
+          "sequence": 6,
+          "key": null,
+          "property": "IBU",
+          "type": "DECIMAL",
+          "length": 5,
+          "precision": 2,
+          "isPrimary": false,
+          "isNotNull": false
+        },
+        {
+          "id": "cb1c19f1-0391-4020-a749-d6a8d3408f62",
+          "sequence": 7,
+          "key": null,
+          "property": "Description",
+          "type": "VARCHAR",
+          "length": 500,
+          "precision": null,
+          "isPrimary": false,
+          "isNotNull": false
+        },
+        {
+          "id": "3bcc4120-f27e-4fa9-8d46-8eb09d5f517e",
+          "sequence": 8,
+          "key": null,
+          "property": "AccountID",
+          "type": "",
+          "length": null,
+          "precision": null,
           "isPrimary": false,
           "isNotNull": true
         }
