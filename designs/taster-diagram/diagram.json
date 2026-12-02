@@ -825,7 +825,11 @@
             "side": "right",
             "t": 0.647960548181559
           },
-          "middleOffset": 0.9210351763249484
+          "middleOffset": 0.9210351763249484,
+          "referencePin": {
+            "side": "left",
+            "t": 0.31689561695344054
+          }
         }
       ],
       "indexes": [
