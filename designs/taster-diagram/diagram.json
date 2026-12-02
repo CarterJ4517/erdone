@@ -274,13 +274,13 @@
           "parentRequired": false,
           "sourcePin": {
             "side": "right",
-            "t": 0.41128188242928676
+            "t": 0.4193713074644772
           },
           "referencePin": {
             "side": "left",
             "t": 0.3999274442518743
           },
-          "targetCardinality": "zero-or-one",
+          "targetCardinality": "zero-or-more",
           "identifying": false,
           "middleOffset": 0.5772025128795238
         }
