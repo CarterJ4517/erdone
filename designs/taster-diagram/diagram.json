@@ -92,6 +92,17 @@
           "precision": null,
           "isPrimary": false,
           "isNotNull": false
+        },
+        {
+          "id": "ef466e7f-d312-40da-92fe-1fe6703ca170",
+          "sequence": 3,
+          "key": null,
+          "property": "",
+          "type": "",
+          "length": null,
+          "precision": null,
+          "isPrimary": false,
+          "isNotNull": true
         }
       ],
       "relationships": []
