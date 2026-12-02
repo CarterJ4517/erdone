@@ -55,7 +55,8 @@
           "length": null,
           "precision": null,
           "isPrimary": false,
-          "isNotNull": true
+          "isNotNull": true,
+          "defaultValue": "CURRENT_TIMESTAMP"
         }
       ],
       "relationships": []
