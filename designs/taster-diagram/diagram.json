@@ -365,6 +365,40 @@
           "precision": null,
           "isPrimary": false,
           "isNotNull": true
+        },
+        {
+          "id": "4340d9a0-baf8-4801-b683-d5c347e06c7a",
+          "sequence": 5,
+          "key": null,
+          "property": "Quantity",
+          "type": "DECIMAL",
+          "length": 5,
+          "precision": 2,
+          "isPrimary": false,
+          "isNotNull": true
+        },
+        {
+          "id": "5ab0212d-a765-4f2c-9bf8-9a9769654ded",
+          "sequence": 6,
+          "key": null,
+          "property": "Comment",
+          "type": "VARCHAR",
+          "length": 500,
+          "precision": null,
+          "isPrimary": false,
+          "isNotNull": true
+        },
+        {
+          "id": "4531e639-0742-4b4e-82e9-d3cef9a64e90",
+          "sequence": 7,
+          "key": null,
+          "property": "CreatedAt",
+          "type": "TIMESTAMP",
+          "length": null,
+          "precision": null,
+          "isPrimary": false,
+          "isNotNull": true,
+          "defaultValue": "CURRENT_TIMESTAMP"
         }
       ],
       "relationships": []
