@@ -60,6 +60,18 @@
         }
       ],
       "relationships": []
+    },
+    {
+      "id": "8062d45a-7d77-4aa2-a8a1-5cfaa2f57735",
+      "name": "BeerCatalog",
+      "position": {
+        "x": 547.9207416839133,
+        "y": 332.51165321576724,
+        "w": 200,
+        "h": 80
+      },
+      "properties": [],
+      "relationships": []
     }
   ],
   "dialect": "mysql",
