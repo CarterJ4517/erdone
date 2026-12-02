@@ -51,7 +51,7 @@
           "sequence": 4,
           "key": null,
           "property": "CreatedAt",
-          "type": "",
+          "type": "TIMESTAMP",
           "length": null,
           "precision": null,
           "isPrimary": false,
