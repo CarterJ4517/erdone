@@ -665,7 +665,7 @@
         {
           "id": "52cbeb9e-a7c6-4004-b968-cf3b024a51d4",
           "sequence": 2,
-          "key": null,
+          "key": "FK",
           "property": "EventID",
           "type": "VARCHAR",
           "length": 255,
@@ -686,7 +686,43 @@
           "defaultValue": "CURRENT_TIMESTAMP"
         }
       ],
-      "relationships": []
+      "relationships": [
+        {
+          "id": "d30cec07-f80d-4c19-aa7b-82ae6b767d7b",
+          "source": {
+            "id": "52cbeb9e-a7c6-4004-b968-cf3b024a51d4"
+          },
+          "reference": {
+            "id": "8b22a261-9d9d-462e-81c6-e375df1279d0"
+          },
+          "columnPairs": [
+            {
+              "reference": {
+                "id": "8b22a261-9d9d-462e-81c6-e375df1279d0"
+              },
+              "source": {
+                "id": "52cbeb9e-a7c6-4004-b968-cf3b024a51d4"
+              }
+            }
+          ],
+          "parentRequired": false,
+          "referencePin": {
+            "side": "left",
+            "t": 0.2566995589552535
+          }
+        }
+      ],
+      "indexes": [
+        {
+          "id": "8466e354-33c9-4671-ab54-56679f882a4f",
+          "name": "IX_BeerContainer_EventID",
+          "keyColumns": [
+            {
+              "columnId": "52cbeb9e-a7c6-4004-b968-cf3b024a51d4"
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "9452c7e0-49ac-4b1e-9150-1a998a230786",
