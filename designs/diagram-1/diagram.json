@@ -45,6 +45,17 @@
           "precision": null,
           "isPrimary": false,
           "isNotNull": true
+        },
+        {
+          "id": "1d466238-63f0-4ae0-ace1-6acea5677ccf",
+          "sequence": 4,
+          "key": null,
+          "property": "CreatedAt",
+          "type": "",
+          "length": null,
+          "precision": null,
+          "isPrimary": false,
+          "isNotNull": true
         }
       ],
       "relationships": []
