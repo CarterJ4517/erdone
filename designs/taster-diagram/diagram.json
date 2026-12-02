@@ -151,7 +151,7 @@
         {
           "id": "3bcc4120-f27e-4fa9-8d46-8eb09d5f517e",
           "sequence": 8,
-          "key": null,
+          "key": "FK",
           "property": "AccountID",
           "type": "VARCHAR",
           "length": 255,
@@ -172,7 +172,39 @@
           "defaultValue": "CURRENT_TIMESTAMP"
         }
       ],
-      "relationships": []
+      "relationships": [
+        {
+          "id": "929d3796-beb2-4179-83fd-50000ad3ae48",
+          "source": {
+            "id": "3bcc4120-f27e-4fa9-8d46-8eb09d5f517e"
+          },
+          "reference": {
+            "id": "f0f8a77b-f901-4696-b25d-219e0679fd07"
+          },
+          "columnPairs": [
+            {
+              "reference": {
+                "id": "f0f8a77b-f901-4696-b25d-219e0679fd07"
+              },
+              "source": {
+                "id": "3bcc4120-f27e-4fa9-8d46-8eb09d5f517e"
+              }
+            }
+          ],
+          "parentRequired": false
+        }
+      ],
+      "indexes": [
+        {
+          "id": "0f85f472-5149-468a-baaa-41eb877f8142",
+          "name": "IX_BeerCatalog_AccountID",
+          "keyColumns": [
+            {
+              "columnId": "3bcc4120-f27e-4fa9-8d46-8eb09d5f517e"
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "f77eed73-101c-4192-af0f-c0fc808d3370",
