@@ -713,7 +713,8 @@
           "sourcePin": {
             "side": "right",
             "t": 0.662059841818211
-          }
+          },
+          "targetCardinality": "one-or-more"
         }
       ],
       "indexes": [
