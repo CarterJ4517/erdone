@@ -321,22 +321,7 @@
           "isNotNull": true
         }
       ],
-      "relationships": [
-        {
-          "id": "e6472288-23b7-45ea-973b-5beb5d3ed804",
-          "source": {
-            "id": "25d75954-8b8d-4576-8a22-38b5a33eb7a2"
-          },
-          "reference": {
-            "id": "35fc4fbf-1e46-4be1-beae-88536c6ee6e2"
-          },
-          "parentRequired": false,
-          "sourcePin": {
-            "side": "left",
-            "t": 0.5267354210716193
-          }
-        }
-      ],
+      "relationships": [],
       "indexes": [
         {
           "id": "e42009d9-9ac1-4c2b-a185-23091c9e7de2",
