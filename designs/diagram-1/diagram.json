@@ -32,7 +32,7 @@
           "length": 255,
           "precision": null,
           "isPrimary": false,
-          "isNotNull": true
+          "isNotNull": false
         }
       ],
       "relationships": []
