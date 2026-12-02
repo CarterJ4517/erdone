@@ -415,7 +415,7 @@
           "parentRequired": true,
           "referencePin": {
             "side": "left",
-            "t": 0.2899405069014311
+            "t": 0.336518342574665
           },
           "sourcePin": {
             "side": "left",
@@ -828,7 +828,7 @@
           "middleOffset": 0.9210351763249484,
           "referencePin": {
             "side": "left",
-            "t": 0.4456732721521298
+            "t": 0.27665918764508757
           }
         }
       ],
