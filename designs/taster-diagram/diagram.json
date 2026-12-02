@@ -433,7 +433,7 @@
           "length": 255,
           "precision": null,
           "isPrimary": false,
-          "isNotNull": true
+          "isNotNull": false
         },
         {
           "id": "a8d4c719-8287-4ece-98e9-2d16eeae684a",
@@ -444,7 +444,7 @@
           "length": null,
           "precision": null,
           "isPrimary": false,
-          "isNotNull": true,
+          "isNotNull": false,
           "defaultValue": "CURRENT_TIMESTAMP"
         }
       ],
@@ -452,14 +452,37 @@
     },
     {
       "id": "9452c7e0-49ac-4b1e-9150-1a998a230786",
-      "name": "",
+      "name": "ContainerBeers",
       "position": {
         "x": 281.8871881907062,
         "y": 351.79499913294825,
         "w": 200,
         "h": 80
       },
-      "properties": [],
+      "properties": [
+        {
+          "id": "3d00810b-dab7-4715-b114-8b8a68b5775a",
+          "sequence": 1,
+          "key": null,
+          "property": "ContainerID",
+          "type": "VARCHAR",
+          "length": 255,
+          "precision": null,
+          "isPrimary": false,
+          "isNotNull": false
+        },
+        {
+          "id": "c0902858-c9ad-4700-9889-f52150d8a0ed",
+          "sequence": 2,
+          "key": null,
+          "property": "EventID",
+          "type": "VARCHAR",
+          "length": 255,
+          "precision": null,
+          "isPrimary": false,
+          "isNotNull": false
+        }
+      ],
       "relationships": []
     }
   ],
