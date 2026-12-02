@@ -481,6 +481,52 @@
           "precision": null,
           "isPrimary": false,
           "isNotNull": false
+        },
+        {
+          "id": "1d4e0884-8f3d-40cf-9c25-31333375c90d",
+          "sequence": 3,
+          "key": null,
+          "property": "BeerID",
+          "type": "VARCHAR",
+          "length": 255,
+          "precision": null,
+          "isPrimary": false,
+          "isNotNull": false
+        }
+      ],
+      "relationships": []
+    },
+    {
+      "id": "eb66ffec-4e01-48d3-a185-526e78c78cd6",
+      "name": "FavoriteBeers",
+      "position": {
+        "x": 281.8871881907062,
+        "y": 607.7949991329483,
+        "w": 200,
+        "h": 80
+      },
+      "properties": [
+        {
+          "id": "feae0404-61a1-4462-b2ac-856183f35b16",
+          "sequence": 1,
+          "key": null,
+          "property": "BeerID",
+          "type": "VARCHAR",
+          "length": 255,
+          "precision": null,
+          "isPrimary": false,
+          "isNotNull": false
+        },
+        {
+          "id": "d0189ce7-348b-443d-931a-dcc0f93075b8",
+          "sequence": 2,
+          "key": null,
+          "property": "AccountID",
+          "type": "VARCHAR",
+          "length": 255,
+          "precision": null,
+          "isPrimary": false,
+          "isNotNull": false
         }
       ],
       "relationships": []
