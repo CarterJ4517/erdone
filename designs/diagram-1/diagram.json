@@ -27,6 +27,17 @@
           "id": "2e95c361-8d27-4bdf-89c5-094a5053f97c",
           "sequence": 2,
           "key": null,
+          "property": "Email",
+          "type": "VARCHAR",
+          "length": 255,
+          "precision": null,
+          "isPrimary": false,
+          "isNotNull": true
+        },
+        {
+          "id": "60802aa4-3d44-4cdc-aa99-77ab06de8c3f",
+          "sequence": 3,
+          "key": null,
           "property": "",
           "type": "",
           "length": null,
