@@ -327,7 +327,7 @@
           "length": 255,
           "precision": null,
           "isPrimary": false,
-          "isNotNull": false
+          "isNotNull": true
         },
         {
           "id": "c3a307a2-1d93-41a1-95cf-c4df1fa9fe11",
@@ -381,7 +381,7 @@
             "side": "right",
             "t": 0.5560612012417624
           },
-          "targetCardinality": "zero-or-one"
+          "targetCardinality": "only-one"
         },
         {
           "id": "3f719234-7c31-4e1f-af0d-9d8d8cdaf279",
