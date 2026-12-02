@@ -153,6 +153,17 @@
           "sequence": 8,
           "key": null,
           "property": "AccountID",
+          "type": "VARCHAR",
+          "length": 255,
+          "precision": null,
+          "isPrimary": false,
+          "isNotNull": false
+        },
+        {
+          "id": "957d013e-e73e-410d-bcd7-ae658b0dd8a6",
+          "sequence": 9,
+          "key": null,
+          "property": "CreatedAt",
           "type": "",
           "length": null,
           "precision": null,
