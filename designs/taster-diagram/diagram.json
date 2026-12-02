@@ -508,7 +508,7 @@
         {
           "id": "6601d041-baff-443d-9097-c45543d2680d",
           "sequence": 3,
-          "key": null,
+          "key": "FK",
           "property": "BeerID",
           "type": "VARCHAR",
           "length": 255,
@@ -562,7 +562,47 @@
           "defaultValue": "CURRENT_TIMESTAMP"
         }
       ],
-      "relationships": []
+      "relationships": [
+        {
+          "id": "f2e73e49-5bad-472b-86f0-bac32cfcbca1",
+          "source": {
+            "id": "6601d041-baff-443d-9097-c45543d2680d"
+          },
+          "reference": {
+            "id": "e962d3e5-8d01-4b07-8668-845ae77e64d9"
+          },
+          "columnPairs": [
+            {
+              "reference": {
+                "id": "e962d3e5-8d01-4b07-8668-845ae77e64d9"
+              },
+              "source": {
+                "id": "6601d041-baff-443d-9097-c45543d2680d"
+              }
+            }
+          ],
+          "parentRequired": false,
+          "referencePin": {
+            "side": "left",
+            "t": 0.2069483891493936
+          },
+          "sourcePin": {
+            "side": "right",
+            "t": 0.47889174855004735
+          }
+        }
+      ],
+      "indexes": [
+        {
+          "id": "43efddb8-eb26-4606-bd0e-c3b801e0d5cd",
+          "name": "IX_Reviews_BeerID",
+          "keyColumns": [
+            {
+              "columnId": "6601d041-baff-443d-9097-c45543d2680d"
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "529da4fb-b3d2-486a-9c6b-61d2e31f8fa1",
