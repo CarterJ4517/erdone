@@ -199,12 +199,57 @@
           "id": "35fc4fbf-1e46-4be1-beae-88536c6ee6e2",
           "sequence": 2,
           "key": null,
-          "property": "DisplayName",
+          "property": "HostID",
           "type": "VARCHAR",
-          "length": null,
+          "length": 255,
+          "precision": null,
+          "isPrimary": false,
+          "isNotNull": false
+        },
+        {
+          "id": "0b2fc5b5-96db-4a52-99d9-95aa8cd9d8b8",
+          "sequence": 3,
+          "key": null,
+          "property": "Title",
+          "type": "VARCHAR",
+          "length": 100,
+          "precision": null,
+          "isPrimary": false,
+          "isNotNull": false
+        },
+        {
+          "id": "caa08196-7601-4f68-8737-ff0485ce2764",
+          "sequence": 4,
+          "key": null,
+          "property": "Type",
+          "type": "VARCHAR",
+          "length": 100,
           "precision": null,
           "isPrimary": false,
           "isNotNull": true
+        },
+        {
+          "id": "ccd54faf-6f13-4b1d-b547-cd4128025d64",
+          "sequence": 5,
+          "key": null,
+          "property": "State",
+          "type": "VARCHAR",
+          "length": 100,
+          "precision": null,
+          "isPrimary": false,
+          "isNotNull": true
+        },
+        {
+          "id": "10bbfec7-285d-41a1-8e58-c601e95a41a0",
+          "sequence": 6,
+          "key": null,
+          "property": "CreatedAt",
+          "type": "TIMESTAMP",
+          "length": null,
+          "precision": null,
+          "isPrimary": false,
+          "isNotNull": true,
+          "defaultValue": "CURRENT_TIMESTAMP"
         }
       ],
       "relationships": []
