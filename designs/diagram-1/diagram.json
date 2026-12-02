@@ -32,7 +32,19 @@
           "length": 255,
           "precision": null,
           "isPrimary": false,
-          "isNotNull": false
+          "isNotNull": false,
+          "isUnique": true
+        },
+        {
+          "id": "65c91470-8d31-4351-b6a4-b3233d4e2c87",
+          "sequence": 3,
+          "key": null,
+          "property": "DisplayName",
+          "type": "VARCHAR",
+          "length": 100,
+          "precision": null,
+          "isPrimary": false,
+          "isNotNull": true
         }
       ],
       "relationships": []
