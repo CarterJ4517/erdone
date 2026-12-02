@@ -353,7 +353,28 @@
           "defaultValue": "CURRENT_TIMESTAMP"
         }
       ],
-      "relationships": []
+      "relationships": [
+        {
+          "id": "2733863d-4bad-4230-8005-71ed80513166",
+          "source": {
+            "id": "1dbf4d68-3908-43db-a065-edbd1e546198"
+          },
+          "reference": {
+            "id": "35fc4fbf-1e46-4be1-beae-88536c6ee6e2"
+          },
+          "columnPairs": [
+            {
+              "reference": {
+                "id": "35fc4fbf-1e46-4be1-beae-88536c6ee6e2"
+              },
+              "source": {
+                "id": "1dbf4d68-3908-43db-a065-edbd1e546198"
+              }
+            }
+          ],
+          "parentRequired": false
+        }
+      ]
     },
     {
       "id": "6ae0ccf3-933b-4182-a418-e1d2552c8ccd",
