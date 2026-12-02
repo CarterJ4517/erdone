@@ -306,19 +306,8 @@
           "length": null,
           "precision": null,
           "isPrimary": false,
-          "isNotNull": true,
+          "isNotNull": false,
           "defaultValue": "CURRENT_TIMESTAMP"
-        },
-        {
-          "id": "5099cf0f-335f-443f-9348-fa9d0d286a05",
-          "sequence": 5,
-          "key": null,
-          "property": "",
-          "type": "",
-          "length": null,
-          "precision": null,
-          "isPrimary": false,
-          "isNotNull": true
         }
       ],
       "relationships": []
