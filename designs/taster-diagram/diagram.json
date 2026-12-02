@@ -271,7 +271,11 @@
               }
             }
           ],
-          "parentRequired": false
+          "parentRequired": false,
+          "sourcePin": {
+            "side": "right",
+            "t": 0.41128188242928676
+          }
         }
       ],
       "indexes": [
