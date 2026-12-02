@@ -796,6 +796,10 @@
           "sourcePin": {
             "side": "right",
             "t": 0.4478648418098151
+          },
+          "referencePin": {
+            "side": "left",
+            "t": 0.4566490347483395
           }
         }
       ],
