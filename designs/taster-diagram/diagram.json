@@ -311,7 +311,7 @@
               }
             }
           ],
-          "parentRequired": false,
+          "parentRequired": true,
           "sourcePin": {
             "side": "right",
             "t": 0.4193713074644772
