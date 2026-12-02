@@ -382,26 +382,6 @@
             "t": 0.5560612012417624
           },
           "targetCardinality": "zero-or-one"
-        },
-        {
-          "id": "55564a6d-a63f-409d-99cd-c8933052f3c8",
-          "source": {
-            "id": "4f035721-8bbc-4deb-8de8-ac9c8233f289"
-          },
-          "reference": {
-            "id": "fdfb1ae8-3771-490b-a793-1fb78b5215c5"
-          },
-          "columnPairs": [
-            {
-              "reference": {
-                "id": "fdfb1ae8-3771-490b-a793-1fb78b5215c5"
-              },
-              "source": {
-                "id": "4f035721-8bbc-4deb-8de8-ac9c8233f289"
-              }
-            }
-          ],
-          "parentRequired": false
         }
       ],
       "indexes": [
