@@ -418,8 +418,8 @@
             "t": 0.336518342574665
           },
           "sourcePin": {
-            "side": "left",
-            "t": 0.3348374879819651
+            "side": "right",
+            "t": 0.5474986559268121
           },
           "targetCardinality": "zero-or-more"
         },
