@@ -321,7 +321,7 @@
         {
           "id": "4f035721-8bbc-4deb-8de8-ac9c8233f289",
           "sequence": 2,
-          "key": null,
+          "key": "FK",
           "property": "EventID",
           "type": "VARCHAR",
           "length": 255,
@@ -357,7 +357,7 @@
         {
           "id": "2733863d-4bad-4230-8005-71ed80513166",
           "source": {
-            "id": "1dbf4d68-3908-43db-a065-edbd1e546198"
+            "id": "4f035721-8bbc-4deb-8de8-ac9c8233f289"
           },
           "reference": {
             "id": "35fc4fbf-1e46-4be1-beae-88536c6ee6e2"
@@ -368,7 +368,7 @@
                 "id": "35fc4fbf-1e46-4be1-beae-88536c6ee6e2"
               },
               "source": {
-                "id": "1dbf4d68-3908-43db-a065-edbd1e546198"
+                "id": "4f035721-8bbc-4deb-8de8-ac9c8233f289"
               }
             }
           ],
