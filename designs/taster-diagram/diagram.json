@@ -742,7 +742,7 @@
         {
           "id": "3d00810b-dab7-4715-b114-8b8a68b5775a",
           "sequence": 1,
-          "key": null,
+          "key": "FK",
           "property": "ContainerID",
           "type": "VARCHAR",
           "length": 255,
@@ -773,7 +773,43 @@
           "isNotNull": false
         }
       ],
-      "relationships": []
+      "relationships": [
+        {
+          "id": "dbd1afb3-6525-4308-ab5a-7c4686b4f71f",
+          "source": {
+            "id": "3d00810b-dab7-4715-b114-8b8a68b5775a"
+          },
+          "reference": {
+            "id": "fdfb1ae8-3771-490b-a793-1fb78b5215c5"
+          },
+          "columnPairs": [
+            {
+              "reference": {
+                "id": "fdfb1ae8-3771-490b-a793-1fb78b5215c5"
+              },
+              "source": {
+                "id": "3d00810b-dab7-4715-b114-8b8a68b5775a"
+              }
+            }
+          ],
+          "parentRequired": false,
+          "sourcePin": {
+            "side": "right",
+            "t": 0.4478648418098151
+          }
+        }
+      ],
+      "indexes": [
+        {
+          "id": "2545241e-601d-4b19-95c5-5cc58972e919",
+          "name": "IX_ContainerBeers_ContainerID",
+          "keyColumns": [
+            {
+              "columnId": "3d00810b-dab7-4715-b114-8b8a68b5775a"
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "eb66ffec-4e01-48d3-a185-526e78c78cd6",
