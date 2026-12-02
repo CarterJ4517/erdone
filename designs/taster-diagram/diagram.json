@@ -915,7 +915,7 @@
         {
           "id": "d0189ce7-348b-443d-931a-dcc0f93075b8",
           "sequence": 2,
-          "key": null,
+          "key": "FK",
           "property": "AccountID",
           "type": "VARCHAR",
           "length": 255,
@@ -953,6 +953,30 @@
             "side": "right",
             "t": 0.572431331915709
           }
+        },
+        {
+          "id": "01c2f937-e784-467f-a3bc-316fd4ceb1e6",
+          "source": {
+            "id": "d0189ce7-348b-443d-931a-dcc0f93075b8"
+          },
+          "reference": {
+            "id": "f0f8a77b-f901-4696-b25d-219e0679fd07"
+          },
+          "columnPairs": [
+            {
+              "reference": {
+                "id": "f0f8a77b-f901-4696-b25d-219e0679fd07"
+              },
+              "source": {
+                "id": "d0189ce7-348b-443d-931a-dcc0f93075b8"
+              }
+            }
+          ],
+          "parentRequired": false,
+          "sourcePin": {
+            "side": "bottom",
+            "t": 1
+          }
         }
       ],
       "indexes": [
@@ -962,6 +986,15 @@
           "keyColumns": [
             {
               "columnId": "feae0404-61a1-4462-b2ac-856183f35b16"
+            }
+          ]
+        },
+        {
+          "id": "239f3f3c-2cdd-4f0a-b4a6-b39b68dcf474",
+          "name": "IX_FavoriteBeers_AccountID",
+          "keyColumns": [
+            {
+              "columnId": "d0189ce7-348b-443d-931a-dcc0f93075b8"
             }
           ]
         }
