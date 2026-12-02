@@ -497,7 +497,7 @@
         {
           "id": "3b6ea387-a44b-4ae1-807d-e5f4db86e466",
           "sequence": 2,
-          "key": null,
+          "key": "FK",
           "property": "ParticipantID",
           "type": "VARCHAR",
           "length": 255,
@@ -590,6 +590,26 @@
             "side": "right",
             "t": 0.47889174855004735
           }
+        },
+        {
+          "id": "ccf19738-db3f-46a0-b35d-429b52a21fe0",
+          "source": {
+            "id": "3b6ea387-a44b-4ae1-807d-e5f4db86e466"
+          },
+          "reference": {
+            "id": "1dbf4d68-3908-43db-a065-edbd1e546198"
+          },
+          "columnPairs": [
+            {
+              "reference": {
+                "id": "1dbf4d68-3908-43db-a065-edbd1e546198"
+              },
+              "source": {
+                "id": "3b6ea387-a44b-4ae1-807d-e5f4db86e466"
+              }
+            }
+          ],
+          "parentRequired": false
         }
       ],
       "indexes": [
@@ -599,6 +619,15 @@
           "keyColumns": [
             {
               "columnId": "6601d041-baff-443d-9097-c45543d2680d"
+            }
+          ]
+        },
+        {
+          "id": "c141b5c1-cb46-4f0d-80a3-5447cddf45e9",
+          "name": "IX_Reviews_ParticipantID",
+          "keyColumns": [
+            {
+              "columnId": "3b6ea387-a44b-4ae1-807d-e5f4db86e466"
             }
           ]
         }
