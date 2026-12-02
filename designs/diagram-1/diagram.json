@@ -1,6 +1,31 @@
 {
   "version": 1,
-  "shapes": [],
+  "shapes": [
+    {
+      "id": "bee70b59-0d53-4189-bb91-923a51c06158",
+      "name": "Accounts",
+      "position": {
+        "x": 868,
+        "y": 365.9000015258789,
+        "w": 200,
+        "h": 80
+      },
+      "properties": [
+        {
+          "id": "f0f8a77b-f901-4696-b25d-219e0679fd07",
+          "sequence": 1,
+          "key": null,
+          "property": "",
+          "type": "",
+          "length": null,
+          "precision": null,
+          "isPrimary": false,
+          "isNotNull": true
+        }
+      ],
+      "relationships": []
+    }
+  ],
   "dialect": "postgres",
   "baseline": [
     {
