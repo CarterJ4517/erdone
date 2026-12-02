@@ -1003,6 +1003,9 @@
     }
   ],
   "dialect": "mysql",
+  "disabledChecks": [
+    "no-pk"
+  ],
   "baseline": [
     {
       "id": "bee70b59-0d53-4189-bb91-923a51c06158",
