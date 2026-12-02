@@ -14,12 +14,12 @@
         {
           "id": "f0f8a77b-f901-4696-b25d-219e0679fd07",
           "sequence": 1,
-          "key": null,
+          "key": "PK",
           "property": "ID",
           "type": "VARCHAR",
           "length": null,
           "precision": null,
-          "isPrimary": false,
+          "isPrimary": true,
           "isNotNull": true
         }
       ],
