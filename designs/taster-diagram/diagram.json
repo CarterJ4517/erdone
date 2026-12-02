@@ -753,7 +753,7 @@
         {
           "id": "c0902858-c9ad-4700-9889-f52150d8a0ed",
           "sequence": 2,
-          "key": null,
+          "key": "FK",
           "property": "EventID",
           "type": "VARCHAR",
           "length": 255,
@@ -801,6 +801,31 @@
             "side": "left",
             "t": 0.4566490347483395
           }
+        },
+        {
+          "id": "4049a2ac-805c-49b5-90f1-2a33cc0463a0",
+          "source": {
+            "id": "c0902858-c9ad-4700-9889-f52150d8a0ed"
+          },
+          "reference": {
+            "id": "8b22a261-9d9d-462e-81c6-e375df1279d0"
+          },
+          "columnPairs": [
+            {
+              "reference": {
+                "id": "8b22a261-9d9d-462e-81c6-e375df1279d0"
+              },
+              "source": {
+                "id": "c0902858-c9ad-4700-9889-f52150d8a0ed"
+              }
+            }
+          ],
+          "parentRequired": false,
+          "sourcePin": {
+            "side": "right",
+            "t": 0.647960548181559
+          },
+          "middleOffset": 0.9210351763249484
         }
       ],
       "indexes": [
@@ -810,6 +835,15 @@
           "keyColumns": [
             {
               "columnId": "3d00810b-dab7-4715-b114-8b8a68b5775a"
+            }
+          ]
+        },
+        {
+          "id": "ecc3ece3-d667-4364-a7b5-e01ab0880ffc",
+          "name": "IX_ContainerBeers_EventID",
+          "keyColumns": [
+            {
+              "columnId": "c0902858-c9ad-4700-9889-f52150d8a0ed"
             }
           ]
         }
