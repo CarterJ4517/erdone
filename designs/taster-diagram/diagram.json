@@ -308,31 +308,9 @@
           "isPrimary": false,
           "isNotNull": false,
           "defaultValue": "CURRENT_TIMESTAMP"
-        },
-        {
-          "id": "25d75954-8b8d-4576-8a22-38b5a33eb7a2",
-          "sequence": 5,
-          "key": "FK",
-          "property": "HostID",
-          "type": "VARCHAR",
-          "length": 255,
-          "precision": null,
-          "isPrimary": false,
-          "isNotNull": true
         }
       ],
-      "relationships": [],
-      "indexes": [
-        {
-          "id": "e42009d9-9ac1-4c2b-a185-23091c9e7de2",
-          "name": "IX_Participants_HostID",
-          "keyColumns": [
-            {
-              "columnId": "25d75954-8b8d-4576-8a22-38b5a33eb7a2"
-            }
-          ]
-        }
-      ]
+      "relationships": []
     },
     {
       "id": "6ae0ccf3-933b-4182-a418-e1d2552c8ccd",
