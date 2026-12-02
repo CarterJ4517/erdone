@@ -271,7 +271,7 @@
               }
             }
           ],
-          "parentRequired": true,
+          "parentRequired": false,
           "sourcePin": {
             "side": "right",
             "t": 0.41128188242928676
@@ -280,7 +280,7 @@
             "side": "left",
             "t": 0.3999274442518743
           },
-          "targetCardinality": "zero-or-more",
+          "targetCardinality": "zero-or-one",
           "identifying": false,
           "middleOffset": 0.5772025128795238
         }
