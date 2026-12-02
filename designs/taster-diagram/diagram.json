@@ -81,6 +81,17 @@
           "precision": null,
           "isPrimary": true,
           "isNotNull": true
+        },
+        {
+          "id": "2612d12b-6b41-4438-9c74-2ad1e2411992",
+          "sequence": 2,
+          "key": null,
+          "property": "Name",
+          "type": "",
+          "length": null,
+          "precision": null,
+          "isPrimary": false,
+          "isNotNull": true
         }
       ],
       "relationships": []
