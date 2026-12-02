@@ -268,11 +268,56 @@
           "id": "1dbf4d68-3908-43db-a065-edbd1e546198",
           "sequence": 1,
           "key": "PK",
+          "property": "ID",
+          "type": "VARCHAR",
+          "length": 255,
+          "precision": null,
+          "isPrimary": true,
+          "isNotNull": true
+        },
+        {
+          "id": "4f035721-8bbc-4deb-8de8-ac9c8233f289",
+          "sequence": 2,
+          "key": null,
+          "property": "EventID",
+          "type": "VARCHAR",
+          "length": 255,
+          "precision": null,
+          "isPrimary": false,
+          "isNotNull": false
+        },
+        {
+          "id": "c3a307a2-1d93-41a1-95cf-c4df1fa9fe11",
+          "sequence": 3,
+          "key": null,
+          "property": "AccountID",
+          "type": "VARCHAR",
+          "length": 255,
+          "precision": null,
+          "isPrimary": false,
+          "isNotNull": false
+        },
+        {
+          "id": "096136a2-d8f5-4040-9ae7-517d820510df",
+          "sequence": 4,
+          "key": null,
+          "property": "CreatedAt",
+          "type": "TIMESTAMP",
+          "length": null,
+          "precision": null,
+          "isPrimary": false,
+          "isNotNull": true,
+          "defaultValue": "CURRENT_TIMESTAMP"
+        },
+        {
+          "id": "5099cf0f-335f-443f-9348-fa9d0d286a05",
+          "sequence": 5,
+          "key": null,
           "property": "",
           "type": "",
           "length": null,
           "precision": null,
-          "isPrimary": true,
+          "isPrimary": false,
           "isNotNull": true
         }
       ],
