@@ -226,7 +226,7 @@
           "length": 100,
           "precision": null,
           "isPrimary": false,
-          "isNotNull": true
+          "isNotNull": false
         },
         {
           "id": "ccd54faf-6f13-4b1d-b547-cd4128025d64",
@@ -237,7 +237,7 @@
           "length": 100,
           "precision": null,
           "isPrimary": false,
-          "isNotNull": true
+          "isNotNull": false
         },
         {
           "id": "10bbfec7-285d-41a1-8e58-c601e95a41a0",
@@ -248,7 +248,7 @@
           "length": null,
           "precision": null,
           "isPrimary": false,
-          "isNotNull": true,
+          "isNotNull": false,
           "defaultValue": "CURRENT_TIMESTAMP"
         }
       ],
@@ -256,14 +256,26 @@
     },
     {
       "id": "aea0172d-cf4c-4f2d-bd86-359380da5a32",
-      "name": "",
+      "name": "Participants",
       "position": {
         "x": 901.1666770048753,
         "y": 75.16254930603316,
         "w": 200,
         "h": 80
       },
-      "properties": [],
+      "properties": [
+        {
+          "id": "1dbf4d68-3908-43db-a065-edbd1e546198",
+          "sequence": 1,
+          "key": "PK",
+          "property": "",
+          "type": "",
+          "length": null,
+          "precision": null,
+          "isPrimary": true,
+          "isNotNull": true
+        }
+      ],
       "relationships": []
     }
   ],
