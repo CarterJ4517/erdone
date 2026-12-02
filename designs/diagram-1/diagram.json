@@ -17,7 +17,7 @@
           "key": "PK",
           "property": "ID",
           "type": "VARCHAR",
-          "length": null,
+          "length": 255,
           "precision": null,
           "isPrimary": true,
           "isNotNull": true
