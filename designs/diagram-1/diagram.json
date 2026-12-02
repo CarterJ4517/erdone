@@ -44,7 +44,7 @@
           "length": 100,
           "precision": null,
           "isPrimary": false,
-          "isNotNull": true
+          "isNotNull": false
         },
         {
           "id": "1d466238-63f0-4ae0-ace1-6acea5677ccf",
@@ -55,7 +55,7 @@
           "length": null,
           "precision": null,
           "isPrimary": false,
-          "isNotNull": true,
+          "isNotNull": false,
           "defaultValue": "CURRENT_TIMESTAMP"
         }
       ],
