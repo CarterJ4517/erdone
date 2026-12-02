@@ -904,7 +904,7 @@
         {
           "id": "feae0404-61a1-4462-b2ac-856183f35b16",
           "sequence": 1,
-          "key": null,
+          "key": "FK",
           "property": "BeerID",
           "type": "VARCHAR",
           "length": 255,
@@ -924,7 +924,48 @@
           "isNotNull": false
         }
       ],
-      "relationships": []
+      "relationships": [
+        {
+          "id": "96d2a9ee-da8c-4fa8-a5d9-475fbb47bc3e",
+          "source": {
+            "id": "feae0404-61a1-4462-b2ac-856183f35b16"
+          },
+          "reference": {
+            "id": "e962d3e5-8d01-4b07-8668-845ae77e64d9"
+          },
+          "columnPairs": [
+            {
+              "reference": {
+                "id": "e962d3e5-8d01-4b07-8668-845ae77e64d9"
+              },
+              "source": {
+                "id": "feae0404-61a1-4462-b2ac-856183f35b16"
+              }
+            }
+          ],
+          "parentRequired": false,
+          "middleOffset": 0.6602286084453198,
+          "referencePin": {
+            "side": "left",
+            "t": 0.237479098892952
+          },
+          "sourcePin": {
+            "side": "right",
+            "t": 0.572431331915709
+          }
+        }
+      ],
+      "indexes": [
+        {
+          "id": "3540523c-de99-41ec-b1b7-f250185a5448",
+          "name": "IX_FavoriteBeers_BeerID",
+          "keyColumns": [
+            {
+              "columnId": "feae0404-61a1-4462-b2ac-856183f35b16"
+            }
+          ]
+        }
+      ]
     }
   ],
   "dialect": "mysql",
