@@ -278,7 +278,7 @@
           },
           "referencePin": {
             "side": "left",
-            "t": 0.3999274442518743
+            "t": 0.3763308819471335
           },
           "targetCardinality": "zero-or-more",
           "identifying": false,
