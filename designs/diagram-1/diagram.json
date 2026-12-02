@@ -20,7 +20,8 @@
           "length": 255,
           "precision": null,
           "isPrimary": true,
-          "isNotNull": true
+          "isNotNull": true,
+          "isUnique": false
         }
       ],
       "relationships": []
