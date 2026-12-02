@@ -342,7 +342,7 @@
           "length": 255,
           "precision": null,
           "isPrimary": false,
-          "isNotNull": true
+          "isNotNull": false
         },
         {
           "id": "6601d041-baff-443d-9097-c45543d2680d",
@@ -353,7 +353,7 @@
           "length": 255,
           "precision": null,
           "isPrimary": false,
-          "isNotNull": true
+          "isNotNull": false
         },
         {
           "id": "8e95faa1-29b0-44ba-ac63-b7baa24d8a8b",
@@ -364,7 +364,7 @@
           "length": null,
           "precision": null,
           "isPrimary": false,
-          "isNotNull": true
+          "isNotNull": false
         },
         {
           "id": "4340d9a0-baf8-4801-b683-d5c347e06c7a",
@@ -375,7 +375,7 @@
           "length": 5,
           "precision": 2,
           "isPrimary": false,
-          "isNotNull": true
+          "isNotNull": false
         },
         {
           "id": "5ab0212d-a765-4f2c-9bf8-9a9769654ded",
@@ -386,7 +386,7 @@
           "length": 500,
           "precision": null,
           "isPrimary": false,
-          "isNotNull": true
+          "isNotNull": false
         },
         {
           "id": "4531e639-0742-4b4e-82e9-d3cef9a64e90",
@@ -397,7 +397,7 @@
           "length": null,
           "precision": null,
           "isPrimary": false,
-          "isNotNull": true,
+          "isNotNull": false,
           "defaultValue": "CURRENT_TIMESTAMP"
         }
       ],
