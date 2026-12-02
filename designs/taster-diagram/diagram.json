@@ -380,7 +380,8 @@
           "sourcePin": {
             "side": "right",
             "t": 0.5560612012417624
-          }
+          },
+          "targetCardinality": "zero-or-one"
         }
       ]
     },
