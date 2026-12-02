@@ -65,8 +65,8 @@
       "id": "8062d45a-7d77-4aa2-a8a1-5cfaa2f57735",
       "name": "BeerCatalog",
       "position": {
-        "x": 547.9207416839133,
-        "y": 332.51165321576724,
+        "x": 493.07605619625747,
+        "y": 354.27541729817034,
         "w": 200,
         "h": 80
       },
@@ -170,6 +170,41 @@
           "isPrimary": false,
           "isNotNull": false,
           "defaultValue": "CURRENT_TIMESTAMP"
+        }
+      ],
+      "relationships": []
+    },
+    {
+      "id": "f77eed73-101c-4192-af0f-c0fc808d3370",
+      "name": "Events",
+      "position": {
+        "x": 639.9983989400854,
+        "y": 137.1435352569688,
+        "w": 200,
+        "h": 80
+      },
+      "properties": [
+        {
+          "id": "8b22a261-9d9d-462e-81c6-e375df1279d0",
+          "sequence": 1,
+          "key": "PK",
+          "property": "ID",
+          "type": "VARCHAR",
+          "length": 255,
+          "precision": null,
+          "isPrimary": true,
+          "isNotNull": true
+        },
+        {
+          "id": "35fc4fbf-1e46-4be1-beae-88536c6ee6e2",
+          "sequence": 2,
+          "key": null,
+          "property": "DisplayName",
+          "type": "VARCHAR",
+          "length": null,
+          "precision": null,
+          "isPrimary": false,
+          "isNotNull": true
         }
       ],
       "relationships": []
