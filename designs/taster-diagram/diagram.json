@@ -382,6 +382,37 @@
             "t": 0.5560612012417624
           },
           "targetCardinality": "zero-or-one"
+        },
+        {
+          "id": "55564a6d-a63f-409d-99cd-c8933052f3c8",
+          "source": {
+            "id": "4f035721-8bbc-4deb-8de8-ac9c8233f289"
+          },
+          "reference": {
+            "id": "fdfb1ae8-3771-490b-a793-1fb78b5215c5"
+          },
+          "columnPairs": [
+            {
+              "reference": {
+                "id": "fdfb1ae8-3771-490b-a793-1fb78b5215c5"
+              },
+              "source": {
+                "id": "4f035721-8bbc-4deb-8de8-ac9c8233f289"
+              }
+            }
+          ],
+          "parentRequired": false
+        }
+      ],
+      "indexes": [
+        {
+          "id": "d707f118-aefd-4aab-81e5-cb209608d5af",
+          "name": "IX_Participants_EventID",
+          "keyColumns": [
+            {
+              "columnId": "4f035721-8bbc-4deb-8de8-ac9c8233f289"
+            }
+          ]
         }
       ]
     },
@@ -389,8 +420,8 @@
       "id": "6ae0ccf3-933b-4182-a418-e1d2552c8ccd",
       "name": "Reviews",
       "position": {
-        "x": 620.1704977804537,
-        "y": 442.87701983734803,
+        "x": 613.349773231157,
+        "y": 508.81069048055025,
         "w": 200,
         "h": 80
       },
