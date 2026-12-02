@@ -5,8 +5,8 @@
       "id": "bee70b59-0d53-4189-bb91-923a51c06158",
       "name": "Accounts",
       "position": {
-        "x": 1103.582313983142,
-        "y": 360.0673972856664,
+        "x": 1148.2959526951988,
+        "y": 370.67741325123916,
         "w": 200,
         "h": 80
       },
@@ -401,7 +401,11 @@
               }
             }
           ],
-          "parentRequired": false
+          "parentRequired": false,
+          "referencePin": {
+            "side": "left",
+            "t": 0.3853465394695912
+          }
         }
       ],
       "indexes": [
