@@ -330,7 +330,11 @@
           "reference": {
             "id": "35fc4fbf-1e46-4be1-beae-88536c6ee6e2"
           },
-          "parentRequired": false
+          "parentRequired": false,
+          "sourcePin": {
+            "side": "left",
+            "t": 0.5267354210716193
+          }
         }
       ],
       "indexes": [
