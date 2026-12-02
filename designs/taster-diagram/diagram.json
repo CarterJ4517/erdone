@@ -258,8 +258,8 @@
       "id": "aea0172d-cf4c-4f2d-bd86-359380da5a32",
       "name": "Participants",
       "position": {
-        "x": 901.1666770048753,
-        "y": 75.16254930603316,
+        "x": 772.1666770048754,
+        "y": 121.16254930603314,
         "w": 200,
         "h": 80
       },
@@ -310,6 +310,18 @@
           "defaultValue": "CURRENT_TIMESTAMP"
         }
       ],
+      "relationships": []
+    },
+    {
+      "id": "6ae0ccf3-933b-4182-a418-e1d2552c8ccd",
+      "name": "",
+      "position": {
+        "x": 844.1666770048754,
+        "y": 538.2189833021018,
+        "w": 200,
+        "h": 80
+      },
+      "properties": [],
       "relationships": []
     }
   ],
