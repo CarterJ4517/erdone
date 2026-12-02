@@ -65,7 +65,7 @@
       "id": "8062d45a-7d77-4aa2-a8a1-5cfaa2f57735",
       "name": "BeerCatalog",
       "position": {
-        "x": 866.7115955954268,
+        "x": 887.9316275265724,
         "y": 478.38690543796866,
         "w": 200,
         "h": 80
@@ -191,7 +191,15 @@
               }
             }
           ],
-          "parentRequired": false
+          "parentRequired": false,
+          "sourcePin": {
+            "side": "right",
+            "t": 0.8482130903653304
+          },
+          "referencePin": {
+            "side": "left",
+            "t": 0.40006223429007975
+          }
         }
       ],
       "indexes": [
