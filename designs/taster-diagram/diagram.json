@@ -164,11 +164,11 @@
           "sequence": 9,
           "key": null,
           "property": "CreatedAt",
-          "type": "",
+          "type": "TIMESTAMP",
           "length": null,
           "precision": null,
           "isPrimary": false,
-          "isNotNull": true
+          "isNotNull": false
         }
       ],
       "relationships": []
