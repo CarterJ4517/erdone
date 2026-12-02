@@ -609,7 +609,15 @@
               }
             }
           ],
-          "parentRequired": false
+          "parentRequired": false,
+          "sourcePin": {
+            "side": "right",
+            "t": 0.37243960625551187
+          },
+          "referencePin": {
+            "side": "left",
+            "t": 0.4245582272451915
+          }
         }
       ],
       "indexes": [
