@@ -98,9 +98,31 @@
           "sequence": 3,
           "key": null,
           "property": "Brewery",
-          "type": "",
-          "length": null,
+          "type": "VARCHAR",
+          "length": 100,
           "precision": null,
+          "isPrimary": false,
+          "isNotNull": true
+        },
+        {
+          "id": "f759999c-1b40-4fca-be63-26b32dae1025",
+          "sequence": 4,
+          "key": null,
+          "property": "Type",
+          "type": "VARCHAR",
+          "length": 100,
+          "precision": null,
+          "isPrimary": false,
+          "isNotNull": true
+        },
+        {
+          "id": "521f3a82-3bf7-40a0-baff-99182978718a",
+          "sequence": 5,
+          "key": null,
+          "property": "ABV",
+          "type": "DECIMAL",
+          "length": 5,
+          "precision": 2,
           "isPrimary": false,
           "isNotNull": true
         }
