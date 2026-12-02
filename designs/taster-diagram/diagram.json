@@ -402,6 +402,53 @@
         }
       ],
       "relationships": []
+    },
+    {
+      "id": "529da4fb-b3d2-486a-9c6b-61d2e31f8fa1",
+      "name": "BeerContainer",
+      "position": {
+        "x": 678.7896446653565,
+        "y": -16.309233695932505,
+        "w": 200,
+        "h": 80
+      },
+      "properties": [
+        {
+          "id": "fdfb1ae8-3771-490b-a793-1fb78b5215c5",
+          "sequence": 1,
+          "key": "PK",
+          "property": "ID",
+          "type": "VARCHAR",
+          "length": 255,
+          "precision": null,
+          "isPrimary": true,
+          "isNotNull": true
+        },
+        {
+          "id": "52cbeb9e-a7c6-4004-b968-cf3b024a51d4",
+          "sequence": 2,
+          "key": null,
+          "property": "EventID",
+          "type": "VARCHAR",
+          "length": 255,
+          "precision": null,
+          "isPrimary": false,
+          "isNotNull": true
+        },
+        {
+          "id": "a8d4c719-8287-4ece-98e9-2d16eeae684a",
+          "sequence": 3,
+          "key": null,
+          "property": "CreatedAt",
+          "type": "TIMESTAMP",
+          "length": null,
+          "precision": null,
+          "isPrimary": false,
+          "isNotNull": true,
+          "defaultValue": "CURRENT_TIMESTAMP"
+        }
+      ],
+      "relationships": []
     }
   ],
   "dialect": "mysql",
