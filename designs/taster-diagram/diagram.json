@@ -279,7 +279,8 @@
           "referencePin": {
             "side": "left",
             "t": 0.3999274442518743
-          }
+          },
+          "targetCardinality": "only-one"
         }
       ],
       "indexes": [
