@@ -87,11 +87,11 @@
           "sequence": 2,
           "key": null,
           "property": "Name",
-          "type": "",
-          "length": null,
+          "type": "VARCHAR",
+          "length": 100,
           "precision": null,
           "isPrimary": false,
-          "isNotNull": true
+          "isNotNull": false
         }
       ],
       "relationships": []
