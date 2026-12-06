@@ -337,7 +337,7 @@
           "parentRequired": true,
           "sourcePin": {
             "side": "right",
-            "t": 0.4193713074644772
+            "t": 0.3386343357628408
           },
           "referencePin": {
             "side": "left",
