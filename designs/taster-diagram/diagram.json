@@ -5,8 +5,8 @@
       "id": "bee70b59-0d53-4189-bb91-923a51c06158",
       "name": "Accounts",
       "position": {
-        "x": 1142.3760175905281,
-        "y": 366.76901253382084,
+        "x": 1192.9187452103977,
+        "y": 374.8099010188001,
         "w": 200,
         "h": 80
       },
@@ -199,7 +199,8 @@
           "referencePin": {
             "side": "left",
             "t": 0.34871871443299457
-          }
+          },
+          "middleOffset": 0.22813866213919307
         }
       ],
       "indexes": [
@@ -472,7 +473,8 @@
           "sourcePin": {
             "side": "right",
             "t": 0.7414807820610013
-          }
+          },
+          "middleOffset": 0.18073752342569574
         }
       ],
       "indexes": [
@@ -1018,7 +1020,7 @@
             }
           ],
           "parentRequired": false,
-          "middleOffset": 0.95,
+          "middleOffset": 0.7796269932464178,
           "sourcePin": {
             "side": "right",
             "t": 0.8374606053643561
@@ -1089,8 +1091,8 @@
       "id": "90cc52a0-6986-4ef4-a2a1-eda9a7ed2767",
       "name": "ReviewUpvotes",
       "position": {
-        "x": 412.286183488528,
-        "y": 807.6060681550844,
+        "x": 389.3122163885873,
+        "y": 809.9034648650784,
         "w": 200,
         "h": 80
       },
@@ -1137,7 +1139,37 @@
               }
             }
           ],
-          "parentRequired": false
+          "parentRequired": false,
+          "middleOffset": 0.8841435856067502
+        },
+        {
+          "id": "5fb1fe2f-f900-4569-a5c9-a35e26506dc4",
+          "source": {
+            "id": "4dc9020f-d771-46ad-a32e-41f8c9ed4144"
+          },
+          "reference": {
+            "id": "9127e277-b3a8-4ff6-b7e9-908fe0dd0ad2"
+          },
+          "columnPairs": [
+            {
+              "reference": {
+                "id": "9127e277-b3a8-4ff6-b7e9-908fe0dd0ad2"
+              },
+              "source": {
+                "id": "4dc9020f-d771-46ad-a32e-41f8c9ed4144"
+              }
+            }
+          ],
+          "parentRequired": false,
+          "middleOffset": 0.48630411491198533,
+          "sourcePin": {
+            "side": "right",
+            "t": 0.8383563504488983
+          },
+          "referencePin": {
+            "side": "left",
+            "t": 0.22510222940626307
+          }
         }
       ]
     },
