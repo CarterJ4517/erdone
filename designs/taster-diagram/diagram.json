@@ -1131,6 +1131,17 @@
           "sequence": 1,
           "key": "PK",
           "property": "ReviewID",
+          "type": "VARCHAR",
+          "length": 255,
+          "precision": null,
+          "isPrimary": true,
+          "isNotNull": true
+        },
+        {
+          "id": "fba3664b-0e10-4f29-972a-a6c3a8f0e27a",
+          "sequence": 2,
+          "key": "PK",
+          "property": "TagID",
           "type": "",
           "length": null,
           "precision": null,
