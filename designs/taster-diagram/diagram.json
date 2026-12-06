@@ -295,7 +295,7 @@
           "id": "40ac5485-0ecf-4b91-8a1a-399896f4a44a",
           "sequence": 7,
           "key": null,
-          "property": "",
+          "property": "JoinCode",
           "type": "",
           "length": null,
           "precision": null,
