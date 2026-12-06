@@ -1080,6 +1080,30 @@
         }
       ],
       "relationships": []
+    },
+    {
+      "id": "90cc52a0-6986-4ef4-a2a1-eda9a7ed2767",
+      "name": "ReviewUpvotes",
+      "position": {
+        "x": 390.68434726414944,
+        "y": 13.230831300486159,
+        "w": 200,
+        "h": 80
+      },
+      "properties": [
+        {
+          "id": "5c1d3a81-a4ec-4436-b31a-fc65ff36e505",
+          "sequence": 1,
+          "key": null,
+          "property": "AccountID",
+          "type": "VARCHAR",
+          "length": null,
+          "precision": null,
+          "isPrimary": false,
+          "isNotNull": true
+        }
+      ],
+      "relationships": []
     }
   ],
   "dialect": "mysql",
