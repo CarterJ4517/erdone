@@ -1097,10 +1097,21 @@
           "key": null,
           "property": "AccountID",
           "type": "VARCHAR",
+          "length": 255,
+          "precision": null,
+          "isPrimary": false,
+          "isNotNull": false
+        },
+        {
+          "id": "4dc9020f-d771-46ad-a32e-41f8c9ed4144",
+          "sequence": 2,
+          "key": null,
+          "property": "ReviewID",
+          "type": "VARCHAR",
           "length": null,
           "precision": null,
           "isPrimary": false,
-          "isNotNull": true
+          "isNotNull": false
         }
       ],
       "relationships": []
