@@ -1089,8 +1089,8 @@
       "id": "90cc52a0-6986-4ef4-a2a1-eda9a7ed2767",
       "name": "ReviewUpvotes",
       "position": {
-        "x": 407.6913900685399,
-        "y": 665.167472135452,
+        "x": 412.286183488528,
+        "y": 807.6060681550844,
         "w": 200,
         "h": 80
       },
@@ -1118,7 +1118,28 @@
           "isNotNull": true
         }
       ],
-      "relationships": []
+      "relationships": [
+        {
+          "id": "8596da9d-b040-4b52-ba2b-2727555fe23f",
+          "source": {
+            "id": "5c1d3a81-a4ec-4436-b31a-fc65ff36e505"
+          },
+          "reference": {
+            "id": "f0f8a77b-f901-4696-b25d-219e0679fd07"
+          },
+          "columnPairs": [
+            {
+              "reference": {
+                "id": "f0f8a77b-f901-4696-b25d-219e0679fd07"
+              },
+              "source": {
+                "id": "5c1d3a81-a4ec-4436-b31a-fc65ff36e505"
+              }
+            }
+          ],
+          "parentRequired": false
+        }
+      ]
     },
     {
       "id": "00a71653-3d0f-4fda-83fe-f1b6ac8abea8",
