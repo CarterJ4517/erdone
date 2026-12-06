@@ -1108,10 +1108,34 @@
           "key": null,
           "property": "ReviewID",
           "type": "VARCHAR",
-          "length": null,
+          "length": 255,
           "precision": null,
           "isPrimary": false,
           "isNotNull": false
+        }
+      ],
+      "relationships": []
+    },
+    {
+      "id": "00a71653-3d0f-4fda-83fe-f1b6ac8abea8",
+      "name": "ReviewTags",
+      "position": {
+        "x": 886.6843472641494,
+        "y": -23.243452344444563,
+        "w": 200,
+        "h": 80
+      },
+      "properties": [
+        {
+          "id": "72e209c5-89cf-4538-a4a7-c2a9e1ca00ed",
+          "sequence": 1,
+          "key": "PK",
+          "property": "ReviewID",
+          "type": "",
+          "length": null,
+          "precision": null,
+          "isPrimary": true,
+          "isNotNull": true
         }
       ],
       "relationships": []
