@@ -296,12 +296,23 @@
           "sequence": 7,
           "key": null,
           "property": "JoinCode",
-          "type": "",
-          "length": null,
+          "type": "VARCHAR",
+          "length": 6,
           "precision": null,
           "isPrimary": false,
           "isNotNull": false,
           "isUnique": true
+        },
+        {
+          "id": "bf66427f-dbf0-49c8-9d90-0fa61abf5641",
+          "sequence": 8,
+          "key": null,
+          "property": "AnonymousReviews",
+          "type": "TINYINT",
+          "length": null,
+          "precision": null,
+          "isPrimary": false,
+          "isNotNull": false
         }
       ],
       "relationships": [
