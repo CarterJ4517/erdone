@@ -583,6 +583,17 @@
           "isPrimary": false,
           "isNotNull": false,
           "defaultValue": "CURRENT_TIMESTAMP"
+        },
+        {
+          "id": "1fcb6416-ffaa-48ff-be74-c91510494a8f",
+          "sequence": 8,
+          "key": null,
+          "property": "",
+          "type": "",
+          "length": null,
+          "precision": null,
+          "isPrimary": false,
+          "isNotNull": false
         }
       ],
       "relationships": [
