@@ -1045,6 +1045,30 @@
           ]
         }
       ]
+    },
+    {
+      "id": "930a6456-15ac-41f9-8e96-4c89610ba9c2",
+      "name": "Tags",
+      "position": {
+        "x": 886.6843472641494,
+        "y": 141.23083130048616,
+        "w": 200,
+        "h": 80
+      },
+      "properties": [
+        {
+          "id": "2439b1e0-6890-49da-b3fb-3f2cf27d55b5",
+          "sequence": 1,
+          "key": "PK",
+          "property": "ID",
+          "type": "",
+          "length": null,
+          "precision": null,
+          "isPrimary": true,
+          "isNotNull": true
+        }
+      ],
+      "relationships": []
     }
   ],
   "dialect": "mysql",
