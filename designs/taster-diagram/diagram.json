@@ -1094,24 +1094,24 @@
         {
           "id": "5c1d3a81-a4ec-4436-b31a-fc65ff36e505",
           "sequence": 1,
-          "key": null,
+          "key": "PK",
           "property": "AccountID",
           "type": "VARCHAR",
           "length": 255,
           "precision": null,
-          "isPrimary": false,
-          "isNotNull": false
+          "isPrimary": true,
+          "isNotNull": true
         },
         {
           "id": "4dc9020f-d771-46ad-a32e-41f8c9ed4144",
           "sequence": 2,
-          "key": null,
+          "key": "PK",
           "property": "ReviewID",
           "type": "VARCHAR",
           "length": 255,
           "precision": null,
-          "isPrimary": false,
-          "isNotNull": false
+          "isPrimary": true,
+          "isNotNull": true
         }
       ],
       "relationships": []
