@@ -589,8 +589,8 @@
           "sequence": 8,
           "key": null,
           "property": "QuantityUnit",
-          "type": "",
-          "length": null,
+          "type": "VARCHAR",
+          "length": 20,
           "precision": null,
           "isPrimary": false,
           "isNotNull": false
@@ -940,8 +940,8 @@
       "id": "eb66ffec-4e01-48d3-a185-526e78c78cd6",
       "name": "FavoriteBeers",
       "position": {
-        "x": 638.2035456810063,
-        "y": 709.4081689370337,
+        "x": 634.7664981442108,
+        "y": 716.2822640106247,
         "w": 200,
         "h": 80
       },
