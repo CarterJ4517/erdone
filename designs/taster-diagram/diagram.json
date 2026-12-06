@@ -588,7 +588,7 @@
           "id": "1fcb6416-ffaa-48ff-be74-c91510494a8f",
           "sequence": 8,
           "key": null,
-          "property": "",
+          "property": "QuantityUnit",
           "type": "",
           "length": null,
           "precision": null,
