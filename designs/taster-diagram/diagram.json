@@ -1062,10 +1062,21 @@
           "key": "PK",
           "property": "ID",
           "type": "VARCHAR",
-          "length": null,
+          "length": 255,
           "precision": null,
           "isPrimary": true,
           "isNotNull": true
+        },
+        {
+          "id": "35d568cf-0b52-48e2-87f2-ddb61f6260a1",
+          "sequence": 2,
+          "key": null,
+          "property": "Name",
+          "type": "VARCHAR",
+          "length": 50,
+          "precision": null,
+          "isPrimary": false,
+          "isNotNull": false
         }
       ],
       "relationships": []
