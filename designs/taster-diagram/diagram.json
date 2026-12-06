@@ -1177,8 +1177,8 @@
       "id": "00a71653-3d0f-4fda-83fe-f1b6ac8abea8",
       "name": "ReviewTags",
       "position": {
-        "x": 218.21731966866537,
-        "y": 617.4743239652291,
+        "x": 214.77122460367423,
+        "y": 608.284737125253,
         "w": 200,
         "h": 80
       },
@@ -1206,7 +1206,32 @@
           "isNotNull": true
         }
       ],
-      "relationships": []
+      "relationships": [
+        {
+          "id": "a2b209a2-df8f-467d-b7a9-26c1e5252618",
+          "source": {
+            "id": "72e209c5-89cf-4538-a4a7-c2a9e1ca00ed"
+          },
+          "reference": {
+            "id": "9127e277-b3a8-4ff6-b7e9-908fe0dd0ad2"
+          },
+          "columnPairs": [
+            {
+              "reference": {
+                "id": "9127e277-b3a8-4ff6-b7e9-908fe0dd0ad2"
+              },
+              "source": {
+                "id": "72e209c5-89cf-4538-a4a7-c2a9e1ca00ed"
+              }
+            }
+          ],
+          "parentRequired": false,
+          "referencePin": {
+            "side": "left",
+            "t": 0.22510222940626307
+          }
+        }
+      ]
     }
   ],
   "dialect": "mysql",
