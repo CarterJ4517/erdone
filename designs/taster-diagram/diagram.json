@@ -1140,7 +1140,11 @@
             }
           ],
           "parentRequired": false,
-          "middleOffset": 0.8841435856067502
+          "middleOffset": 0.8841435856067502,
+          "referencePin": {
+            "side": "left",
+            "t": 0.42734725791033173
+          }
         },
         {
           "id": "5fb1fe2f-f900-4569-a5c9-a35e26506dc4",
