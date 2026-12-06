@@ -1056,7 +1056,7 @@
       "id": "930a6456-15ac-41f9-8e96-4c89610ba9c2",
       "name": "Tags",
       "position": {
-        "x": 415.0618124115466,
+        "x": 420.80530418653177,
         "y": 667.0025498541718,
         "w": 200,
         "h": 80
@@ -1233,6 +1233,34 @@
           "sourcePin": {
             "side": "right",
             "t": 0.5435125569822409
+          }
+        },
+        {
+          "id": "7a94c232-07df-4bd2-83c7-26a9f9884a98",
+          "source": {
+            "id": "fba3664b-0e10-4f29-972a-a6c3a8f0e27a"
+          },
+          "reference": {
+            "id": "2439b1e0-6890-49da-b3fb-3f2cf27d55b5"
+          },
+          "columnPairs": [
+            {
+              "reference": {
+                "id": "2439b1e0-6890-49da-b3fb-3f2cf27d55b5"
+              },
+              "source": {
+                "id": "fba3664b-0e10-4f29-972a-a6c3a8f0e27a"
+              }
+            }
+          ],
+          "parentRequired": false,
+          "sourcePin": {
+            "side": "right",
+            "t": 0.8306871457314995
+          },
+          "referencePin": {
+            "side": "left",
+            "t": 0.5735104040978138
           }
         }
       ]
