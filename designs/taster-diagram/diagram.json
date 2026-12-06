@@ -300,7 +300,8 @@
           "length": null,
           "precision": null,
           "isPrimary": false,
-          "isNotNull": true
+          "isNotNull": false,
+          "isUnique": true
         }
       ],
       "relationships": [
